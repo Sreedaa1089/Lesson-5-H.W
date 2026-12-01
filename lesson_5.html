@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Lesson 5 H.W</title>
+    </head>
+    <body>
+        <h1>Book Donation Form</h1>
+        <p>Fill this form if you want to donate a book.</p>
+        <form>
+            <fieldset>
+                <legend>Donor Details</legend>
+            <label>Your Name</label><br>
+            <input type="text"><br>
+            <label>Donor ID</label><br>
+            <input type="password"><br>
+            <label>Donation Date</label><br>
+            <input type="date"><br>
+            </fieldset>
+            <fieldset>
+                <label>Book Category</label><br>
+            <select id="category">
+            <option value="book category">--Book Category--</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Science">Science</option>
+            <option value="History">History</option>
+            <option value="Education">Education</option>
+            </select><br>
+            <legend>Book Details</legend>
+            <label>Book Condition</label><br>
+            <input type="radio" name="condition" value="New">New<br>
+            <input type="radio" name="condition" value="Good">Good<br>
+            <input type="radio" name="condition" value="Used">Used<br>
+            <label>Book Title</label><br>
+            <textarea id="title" rows="1" cols=""10></textarea><br>
+            <label>Any Notes?</label><br>
+            <textarea id="notes" rows="5" cols="30"  placeholder="My book has been well maintained."></textarea><br>
+            </fieldset>
+            <fieldset>
+                <legend>Drop off Days</legend>
+            <label>Which day do you want to drop off your book?</label><br>
+            <input type="checkbox" value="Monday">Monday<br>
+            <input type="checkbox" value="Wednesday">Wednesday<br>
+            <input type="checkbox" value="Friday">Friday<br>
+            </fieldset>
+            <button type="submit">Donate My Book</button>
+        </form>
+    </body>
+</html>
